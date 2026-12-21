@@ -152,23 +152,22 @@ if user_input:
 
 
     # Agent Response
+        # Agent Response
     with st.chat_message("assistant"):
 
-        with st.spinner("Thinking..."):
-
-            result = agent.invoke(
+        response = st.write_stream(
+            token.content
+            for token, metadata in agent.stream(
                 {
                     "messages": [
                         {"role": "user", "content": user_input}
                     ]
                 },
-                config=st.session_state.config
+                config=st.session_state.config,
+                stream_mode="messages"
             )
-
-            response = result["messages"][-1].content
-
-            st.markdown(response)
-
+            if token.content
+        )
 
     # Save Response
     st.session_state.messages.append(
