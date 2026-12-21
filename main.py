@@ -11,8 +11,8 @@ load_dotenv()
 
 # Streamlit Configuration
 st.set_page_config(
-    page_title="AI Agent Chatbot",
-    page_icon="🤖"
+    page_title="Eigen - Chat AI Agent",
+    page_icon="🌸"
 )
 
 
@@ -121,8 +121,8 @@ if "config" not in st.session_state:
 
 
 # UI
-st.title("🤖 AI Agent LBot")
-st.caption("Powered by LangChain + Groq")
+st.title("🤖 Eigen - The Helpful AI Agent")
+st.caption("Powered by the Heart of Intelligence")
 
 
 # Display Chat History
