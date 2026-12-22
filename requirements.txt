@@ -47,6 +47,7 @@ langgraph-checkpoint==4.4.1
 langgraph-prebuilt==1.2.0
 langgraph-sdk==0.4.17
 langsmith==0.18.1
+langchain-google-genai
 MarkupSafe==3.0.4
 matplotlib-inline==0.2.2
 meteorjson==3.13.0
