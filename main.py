@@ -21,7 +21,7 @@ st.set_page_config(
 def create_my_agent():
 
     agent = create_agent(
-        model="groq:openai/gpt-oss-120b",
+        model="google_genai:gemini-3.1-flash-lite",
         tools=[],
         checkpointer=InMemorySaver(),
         system_prompt="""
